@@ -1,0 +1,13 @@
+truck,load_kg,distance_km,route
+1,1962,109.8,Market -> Farm 1 -> Farm 10 -> Farm 14 -> Market
+2,1897,92.4,Market -> Farm 3 -> Farm 21 -> Farm 26 -> Market
+3,1987,144.4,Market -> Farm 5 -> Farm 30 -> Farm 9 -> Farm 39 -> Market
+4,1958,112.6,Market -> Farm 6 -> Farm 13 -> Farm 24 -> Market
+5,1794,123.3,Market -> Farm 17 -> Farm 27 -> Farm 7 -> Market
+6,770,35.8,Market -> Farm 8 -> Farm 31 -> Market
+7,1914,121.9,Market -> Farm 11 -> Farm 28 -> Farm 19 -> Farm 34 -> Market
+8,1824,94.3,Market -> Farm 23 -> Farm 37 -> Farm 15 -> Market
+9,1319,81.8,Market -> Farm 16 -> Farm 18 -> Farm 36 -> Market
+10,1770,146.7,Market -> Farm 22 -> Farm 25 -> Farm 38 -> Farm 4 -> Market
+11,1820,119.1,Market -> Farm 2 -> Farm 20 -> Farm 35 -> Farm 29 -> Market
+12,1777,105.3,Market -> Farm 33 -> Farm 40 -> Farm 12 -> Farm 32 -> Market
